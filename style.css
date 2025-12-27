@@ -1,0 +1,100 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(105deg, #fff3ea 60%, #f9ebff 100%);
+}
+.gradient-header {
+  background: linear-gradient(100deg, #7b2ff2 0%, #f357a8 100%);
+  color: #fff;
+  border-radius: 18px 18px 0 0;
+  padding: 36px 32px 18px 32px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 32px rgba(123,47,242,0.13);
+  animation: fadeInDown .6s cubic-bezier(.41,.7,.45,1.41);
+  position: relative;
+  overflow: hidden;
+}
+.card {
+  border-radius: 14px;
+  box-shadow: 0 4px 26px rgba(243,87,168,0.11);
+  background: #f9f6fe;
+  border: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.card:hover {
+  transform: scale(1.02) translateY(-2px);
+  box-shadow: 0 12px 44px rgba(123,47,242,.13);
+}
+.table {
+  background: rgba(255,255,255,0.97);
+  border-radius: 10px;
+  box-shadow: 0 2px 16px rgba(123,47,242,0.09);
+}
+.table thead {
+  background: linear-gradient(90deg, #f357a8, #7b2ff2);
+  color: #fff;
+}
+.table td, .table th {
+  border: none !important;
+  padding: 14px 12px;
+  font-size: 1em;
+}
+.badge-first {
+  background: linear-gradient(75deg, #fccb05, #f357a8 85%);
+  color: #fff;
+  font-size: 1em;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 12px rgba(243,87,168,0.14);
+}
+.badge-second {
+  background: linear-gradient(90deg, #2ed8b6, #8fd3f4 80%);
+  color: #fff;
+}
+.badge-third {
+  background: linear-gradient(75deg, #fca26e, #ffe9e0 60%);
+  color: #543b2f;
+}
+.badge-fail {
+  background: linear-gradient(85deg, #f35d5d 60%, #7b2ff2 120%);
+  color: #fff;
+}
+.animated-counter {
+  font-size: 2.2rem;
+  color: #f357a8;
+  font-weight: 700;
+  margin-bottom: 6px;
+  text-shadow: 0 2px 6px rgba(123,47,242,0.15);
+  animation: fadeInUp 1s;
+  transition: color .18s, text-shadow .22s;
+}
+.toast {
+  position: fixed;
+  top: 90px;
+  right: 28px;
+  z-index: 9999;
+  min-width: 240px;
+  background: linear-gradient(90deg, #8fd3f4, #f357a8);
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(123,47,242,.09);
+}
+@keyframes fadeInDown {
+  0%{opacity:0;transform:translateY(-24px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeInUp {
+  0%{opacity:0;transform:translateY(40px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+@media print {
+  body, .card {
+    background: #fff !important;
+    box-shadow: none;
+  }
+  .gradient-header {
+    background: linear-gradient(100deg,#ded0ed,#f8d7e8);
+    color: #333;
+  }
+}
